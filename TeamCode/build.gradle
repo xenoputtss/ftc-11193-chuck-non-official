@@ -24,8 +24,17 @@ android {
     packagingOptions {
         jniLibs.useLegacyPackaging true
     }
+
+    // Lets unit tests run on a laptop without a robot or an Android device.
+    testOptions {
+        unitTests.returnDefaultValues = true
+    }
 }
 
 dependencies {
     implementation project(':FtcRobotController')
+
+    // Unit tests. Run them with: ./gradlew :TeamCode:testDebugUnitTest
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.mockito:mockito-core:5.14.2'
 }

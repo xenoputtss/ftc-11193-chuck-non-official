@@ -35,4 +35,11 @@ Robot code for an FTC team. The students who read and change this code are in ju
 
 - Java is pinned with asdf (`.tool-versions`, OpenJDK 21).
 - Create a `local.properties` file (gitignored) that points to the Android SDK, for example `sdk.dir=/home/<you>/Android/Sdk`.
-- Build with `./gradlew :TeamCode:assembleDebug`. There are no unit tests, so a successful build is the check before deploying to the robot.
+- Build with `./gradlew :TeamCode:assembleDebug`.
+
+## Testing
+
+- Unit tests live in `TeamCode/src/test/java/` and run on a laptop with no robot: `./gradlew :TeamCode:testDebugUnitTest`.
+- Tests use JUnit 4 and Mockito. Fake the hardware with `mock(...)` (motors, servos, Limelight, `HardwareMap`).
+- Fix bugs red-green: write a test that fails because of the bug, then make the smallest change that turns it green.
+- Write tests the same way as robot code: one simple story per test, with a comment saying what bug or behavior it checks.
