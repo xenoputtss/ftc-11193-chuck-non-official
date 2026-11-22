@@ -41,5 +41,6 @@ Robot code for an FTC team. The students who read and change this code are in ju
 
 - Unit tests live in `TeamCode/src/test/java/` and run on a laptop with no robot: `./gradlew :TeamCode:testDebugUnitTest`.
 - Tests use JUnit 4 and Mockito. Fake the hardware with `mock(...)` (motors, servos, Limelight, `HardwareMap`).
+- Fake objects in unit tests are the only kind of mock hardware we use. Do not add robot simulators or bench-hub test setups.
 - Fix bugs red-green: write a test that fails because of the bug, then make the smallest change that turns it green.
 - Write tests the same way as robot code: one simple story per test, with a comment saying what bug or behavior it checks.
