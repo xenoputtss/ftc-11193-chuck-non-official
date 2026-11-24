@@ -1,0 +1,244 @@
+{
+  "version": "2.0.0",
+  "startPoint": {
+    "x": 57.3029,
+    "y": 9.5635,
+    "locked": false,
+    "headingDeg": 270
+  },
+  "lines": [
+    {
+      "id": "line-0",
+      "color": "#ffc516",
+      "name": "cornerIntake",
+      "locked": false,
+      "waitBeforeMs": 0,
+      "waitAfterMs": 0,
+      "waitBeforeName": "",
+      "waitAfterName": "",
+      "kind": "atomic",
+      "endPoint": {
+        "x": 7,
+        "y": 11
+      },
+      "controlPoints": [
+        {
+          "x": 30.7495,
+          "y": 41.7432
+        }
+      ],
+      "heading": {
+        "type": "linear",
+        "startDeg": 270,
+        "endDeg": 267
+      }
+    },
+    {
+      "id": "line-1",
+      "color": "#3b82f6",
+      "name": "cornerShoot",
+      "locked": false,
+      "waitBeforeMs": 0,
+      "waitAfterMs": 0,
+      "waitBeforeName": "",
+      "waitAfterName": "",
+      "kind": "atomic",
+      "endPoint": {
+        "x": 57.6727,
+        "y": 9.4616
+      },
+      "controlPoints": [
+        {
+          "x": 30.488,
+          "y": 41.9705
+        }
+      ],
+      "heading": {
+        "type": "linear",
+        "startDeg": 267,
+        "endDeg": 270
+      }
+    },
+    {
+      "id": "line-2",
+      "color": "#22c55e",
+      "name": "insideCornerShoot",
+      "locked": false,
+      "waitBeforeMs": 0,
+      "waitAfterMs": 0,
+      "waitBeforeName": "",
+      "waitAfterName": "",
+      "kind": "atomic",
+      "endPoint": {
+        "x": 63.0793,
+        "y": 126.5032
+      },
+      "controlPoints": [
+        {
+          "x": 45.4274,
+          "y": 32.2036
+        },
+        {
+          "x": 87.2735,
+          "y": 52.7332
+        },
+        {
+          "x": 43.1017,
+          "y": 108.4445
+        }
+      ],
+      "heading": {
+        "type": "linear",
+        "startDeg": 270,
+        "endDeg": 86
+      }
+    },
+    {
+      "id": "line-3",
+      "color": "#f97316",
+      "name": "flwIntake",
+      "locked": false,
+      "waitBeforeMs": 0,
+      "waitAfterMs": 0,
+      "waitBeforeName": "",
+      "waitAfterName": "",
+      "kind": "atomic",
+      "endPoint": {
+        "x": 50.5506,
+        "y": 122.209
+      },
+      "controlPoints": [
+        {
+          "x": 52.639,
+          "y": 83.1769
+        }
+      ],
+      "heading": {
+        "type": "linear",
+        "startDeg": 90,
+        "endDeg": 90
+      }
+    },
+    {
+      "id": "line-4",
+      "color": "#a855f7",
+      "name": "flwShoot",
+      "locked": false,
+      "waitBeforeMs": 0,
+      "waitAfterMs": 0,
+      "waitBeforeName": "",
+      "waitAfterName": "",
+      "kind": "atomic",
+      "endPoint": {
+        "x": 63.5682,
+        "y": 126.2905
+      },
+      "controlPoints": [
+        {
+          "x": 54.9512,
+          "y": 76.9512
+        }
+      ],
+      "heading": {
+        "type": "linear",
+        "startDeg": 90,
+        "endDeg": 86
+      }
+    },
+    {
+      "id": "line-5",
+      "color": "#14b8a6",
+      "name": "flwIntake2 (piecewise heading, approx.)",
+      "locked": false,
+      "waitBeforeMs": 0,
+      "waitAfterMs": 0,
+      "waitBeforeName": "",
+      "waitAfterName": "",
+      "kind": "atomic",
+      "endPoint": {
+        "x": 15.5727,
+        "y": 46.7357
+      },
+      "controlPoints": [
+        {
+          "x": 68.9512,
+          "y": 97.616
+        },
+        {
+          "x": 5.0184,
+          "y": 119.4797
+        },
+        {
+          "x": 63.8692,
+          "y": 56.2505
+        }
+      ],
+      "heading": {
+        "type": "linear",
+        "startDeg": 86,
+        "endDeg": 180
+      }
+    },
+    {
+      "id": "line-6",
+      "color": "#ec4899",
+      "name": "flwShoot2",
+      "locked": false,
+      "waitBeforeMs": 0,
+      "waitAfterMs": 0,
+      "waitBeforeName": "",
+      "waitAfterName": "",
+      "kind": "atomic",
+      "endPoint": {
+        "x": 64.4816,
+        "y": 125.5737
+      },
+      "controlPoints": [
+        {
+          "x": 64.3683,
+          "y": 55.8536
+        },
+        {
+          "x": 4.9761,
+          "y": 118.9678
+        },
+        {
+          "x": 69.2284,
+          "y": 97.2965
+        }
+      ],
+      "heading": {
+        "type": "linear",
+        "startDeg": 180,
+        "endDeg": 86
+      }
+    },
+    {
+      "id": "line-7",
+      "color": "#ef4444",
+      "name": "park",
+      "locked": false,
+      "waitBeforeMs": 0,
+      "waitAfterMs": 0,
+      "waitBeforeName": "",
+      "waitAfterName": "",
+      "kind": "atomic",
+      "endPoint": {
+        "x": 12.1133,
+        "y": 89.0
+      },
+      "controlPoints": [
+        {
+          "x": 49.4816,
+          "y": 99.2808
+        }
+      ],
+      "heading": {
+        "type": "linear",
+        "startDeg": 86,
+        "endDeg": 0
+      }
+    }
+  ],
+  "shapes": []
+}

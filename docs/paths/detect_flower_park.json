@@ -1,0 +1,132 @@
+{
+  "version": "2.0.0",
+  "startPoint": {
+    "x": 59.3442,
+    "y": 131.6296,
+    "locked": false,
+    "headingDeg": 90
+  },
+  "lines": [
+    {
+      "id": "line-0",
+      "color": "#ffc516",
+      "name": "flowerIntake",
+      "locked": false,
+      "waitBeforeMs": 0,
+      "waitAfterMs": 0,
+      "waitBeforeName": "",
+      "waitAfterName": "",
+      "kind": "atomic",
+      "endPoint": {
+        "x": 46.8035,
+        "y": 127.7555
+      },
+      "controlPoints": [
+        {
+          "x": 48.4892,
+          "y": 75.8071
+        }
+      ],
+      "heading": {
+        "type": "linear",
+        "startDeg": 90,
+        "endDeg": 90
+      }
+    },
+    {
+      "id": "line-1",
+      "color": "#3b82f6",
+      "name": "jiggleOut",
+      "locked": false,
+      "waitBeforeMs": 0,
+      "waitAfterMs": 0,
+      "waitBeforeName": "",
+      "waitAfterName": "",
+      "kind": "atomic",
+      "endPoint": {
+        "x": 46.8,
+        "y": 120
+      },
+      "controlPoints": [],
+      "heading": {
+        "type": "linear",
+        "startDeg": 90,
+        "endDeg": 90
+      }
+    },
+    {
+      "id": "line-2",
+      "color": "#22c55e",
+      "name": "jiggleIn",
+      "locked": false,
+      "waitBeforeMs": 0,
+      "waitAfterMs": 0,
+      "waitBeforeName": "",
+      "waitAfterName": "",
+      "kind": "atomic",
+      "endPoint": {
+        "x": 46.8,
+        "y": 127.5
+      },
+      "controlPoints": [],
+      "heading": {
+        "type": "linear",
+        "startDeg": 90,
+        "endDeg": 90
+      }
+    },
+    {
+      "id": "line-3",
+      "color": "#f97316",
+      "name": "flowerShoot",
+      "locked": false,
+      "waitBeforeMs": 0,
+      "waitAfterMs": 0,
+      "waitBeforeName": "",
+      "waitAfterName": "",
+      "kind": "atomic",
+      "endPoint": {
+        "x": 59.4232,
+        "y": 131.0538
+      },
+      "controlPoints": [
+        {
+          "x": 54.7809,
+          "y": 75.1814
+        }
+      ],
+      "heading": {
+        "type": "linear",
+        "startDeg": 90,
+        "endDeg": 88
+      }
+    },
+    {
+      "id": "line-4",
+      "color": "#a855f7",
+      "name": "park",
+      "locked": false,
+      "waitBeforeMs": 0,
+      "waitAfterMs": 0,
+      "waitBeforeName": "",
+      "waitAfterName": "",
+      "kind": "atomic",
+      "endPoint": {
+        "x": 10.1352,
+        "y": 120.2195
+      },
+      "controlPoints": [
+        {
+          "x": 58.7042,
+          "y": 112.7787
+        }
+      ],
+      "heading": {
+        "type": "linear",
+        "startDeg": 88,
+        "endDeg": 0
+      }
+    }
+  ],
+  "shapes": []
+}

@@ -1,0 +1,154 @@
+{
+  "version": "2.0.0",
+  "startPoint": {
+    "x": 57.3029,
+    "y": 9.5635,
+    "locked": false,
+    "headingDeg": 270
+  },
+  "lines": [
+    {
+      "id": "line-0",
+      "color": "#ffc516",
+      "name": "cornerIntake",
+      "locked": false,
+      "waitBeforeMs": 0,
+      "waitAfterMs": 0,
+      "waitBeforeName": "",
+      "waitAfterName": "",
+      "kind": "atomic",
+      "endPoint": {
+        "x": 9.25,
+        "y": 13.5
+      },
+      "controlPoints": [
+        {
+          "x": 9.326,
+          "y": 53.1352
+        }
+      ],
+      "heading": {
+        "type": "linear",
+        "startDeg": 270,
+        "endDeg": 266
+      }
+    },
+    {
+      "id": "line-1",
+      "color": "#3b82f6",
+      "name": "cornerShoot",
+      "locked": false,
+      "waitBeforeMs": 0,
+      "waitAfterMs": 0,
+      "waitBeforeName": "",
+      "waitAfterName": "",
+      "kind": "atomic",
+      "endPoint": {
+        "x": 57.6727,
+        "y": 9.4616
+      },
+      "controlPoints": [
+        {
+          "x": 30.488,
+          "y": 41.9705
+        }
+      ],
+      "heading": {
+        "type": "linear",
+        "startDeg": 267,
+        "endDeg": 270
+      }
+    },
+    {
+      "id": "line-2",
+      "color": "#22c55e",
+      "name": "flowerIntake (piecewise heading, approx.)",
+      "locked": false,
+      "waitBeforeMs": 0,
+      "waitAfterMs": 0,
+      "waitBeforeName": "",
+      "waitAfterName": "",
+      "kind": "atomic",
+      "endPoint": {
+        "x": 15.434,
+        "y": 45.9938
+      },
+      "controlPoints": [
+        {
+          "x": 59.85,
+          "y": 30.7607
+        },
+        {
+          "x": 19.1725,
+          "y": 17.1748
+        },
+        {
+          "x": 60.7717,
+          "y": 47.0304
+        }
+      ],
+      "heading": {
+        "type": "linear",
+        "startDeg": 270,
+        "endDeg": 180
+      }
+    },
+    {
+      "id": "line-3",
+      "color": "#f97316",
+      "name": "flowerShoot (piecewise heading, approx.)",
+      "locked": false,
+      "waitBeforeMs": 0,
+      "waitAfterMs": 0,
+      "waitBeforeName": "",
+      "waitAfterName": "",
+      "kind": "atomic",
+      "endPoint": {
+        "x": 57.9207,
+        "y": 9.3291
+      },
+      "controlPoints": [
+        {
+          "x": 44.9138,
+          "y": 45.1497
+        },
+        {
+          "x": 28.4227,
+          "y": 10.3996
+        }
+      ],
+      "heading": {
+        "type": "linear",
+        "startDeg": 180,
+        "endDeg": 270
+      }
+    },
+    {
+      "id": "line-4",
+      "color": "#a855f7",
+      "name": "path5 park (piecewise heading, approx.)",
+      "locked": false,
+      "waitBeforeMs": 0,
+      "waitAfterMs": 0,
+      "waitBeforeName": "",
+      "waitAfterName": "",
+      "kind": "atomic",
+      "endPoint": {
+        "x": 9.9879,
+        "y": 90.8272
+      },
+      "controlPoints": [
+        {
+          "x": 15.5188,
+          "y": 46.2705
+        }
+      ],
+      "heading": {
+        "type": "linear",
+        "startDeg": 270,
+        "endDeg": 277.1
+      }
+    }
+  ],
+  "shapes": []
+}

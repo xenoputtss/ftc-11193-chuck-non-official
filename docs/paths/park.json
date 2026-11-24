@@ -1,0 +1,38 @@
+{
+  "version": "2.0.0",
+  "startPoint": {
+    "x": 10.6575,
+    "y": 130.2164,
+    "locked": false,
+    "headingDeg": 0
+  },
+  "lines": [
+    {
+      "id": "line-0",
+      "color": "#ffc516",
+      "name": "path1",
+      "locked": false,
+      "waitBeforeMs": 0,
+      "waitAfterMs": 0,
+      "waitBeforeName": "",
+      "waitAfterName": "",
+      "kind": "atomic",
+      "endPoint": {
+        "x": 12.221,
+        "y": 113.1344
+      },
+      "controlPoints": [
+        {
+          "x": 38.5958,
+          "y": 122.535
+        }
+      ],
+      "heading": {
+        "type": "linear",
+        "startDeg": 0,
+        "endDeg": 3
+      }
+    }
+  ],
+  "shapes": []
+}
