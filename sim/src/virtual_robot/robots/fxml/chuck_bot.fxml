@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Top view of the 11193 robot. The front of the robot is at the top. -->
+
+<?import javafx.scene.Group?>
+<?import javafx.scene.shape.Rectangle?>
+
+<Group xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="virtual_robot.robots.classes.ChuckBot">
+    <children>
+        <!-- Chassis: must be the lowest 75x75 rectangle -->
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#3a3f44" height="75.0" stroke="BLACK" strokeType="INSIDE" width="75.0" />
+
+        <!-- Wheels -->
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#1e90ff" height="20.0" stroke="BLACK" strokeType="INSIDE" width="10.0" />
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#1e90ff" height="20.0" stroke="BLACK" strokeType="INSIDE" width="10.0" y="55.0" />
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#1e90ff" height="20.0" stroke="BLACK" strokeType="INSIDE" width="10.0" x="65.0" />
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#1e90ff" height="20.0" stroke="BLACK" strokeType="INSIDE" width="10.0" x="65.0" y="55.0" />
+
+        <!-- Intake roller at the front: green = intaking, red = reversing -->
+        <Rectangle fx:id="intakeRoller" arcHeight="4.0" arcWidth="4.0" fill="DIMGRAY" height="8.0" stroke="BLACK" strokeType="INSIDE" width="45.0" x="15.0" y="2.0" />
+
+        <!-- Catapult arm: orange = shooting, blue = resetting -->
+        <Rectangle fx:id="catapultArm" arcHeight="4.0" arcWidth="4.0" fill="SILVER" height="40.0" stroke="BLACK" strokeType="INSIDE" width="12.0" x="31.5" y="18.0" />
+
+        <!-- Blinkin light bar at the back, colored by the current pattern -->
+        <Rectangle fx:id="lightBar" arcHeight="4.0" arcWidth="4.0" fill="BLACK" height="8.0" stroke="BLACK" strokeType="INSIDE" width="45.0" x="15.0" y="64.0" />
+    </children>
+</Group>
